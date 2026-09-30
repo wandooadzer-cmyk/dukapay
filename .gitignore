@@ -5,7 +5,6 @@ contracts/target/
 contracts/**/test_snapshots/
 contracts/cobertura.xml
 dist
-.env
 .next
 .cargo-home/
 .cargo-target/
@@ -32,3 +31,4 @@ frontend/.env.production
 
 # soroban test snapshots
 contracts/*/test_snapshots/
+config.bat
